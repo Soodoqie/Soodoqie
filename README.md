@@ -1,37 +1,24 @@
 <div align="center">
 
-<img src="assets/banner-drain.jpg" alt="./soodoesqai.sh — WoW 3.3.5a // Lua 5.1 // Zero-Taint" width="100%" />
+<a href="https://github.com/Soodoqie?tab=repositories"><img src="assets/banner-live.svg" alt="./soodoesqai.sh — Animated Drain Gothic Profile Banner" width="100%" /></a>
 
 <br/>
 
-[![Telegram](https://img.shields.io/badge/TELEGRAM-@sodooqie-18181b?style=for-the-badge&logo=telegram&logoColor=e4e4e7&labelColor=050505)](https://t.me/sodooqie)
-[![Client](https://img.shields.io/badge/CLIENT-WOW%203.3.5A%20(30300)-18181b?style=for-the-badge&labelColor=050505)](https://github.com/Soodoqie?tab=repositories)
-[![Lua 5.1](https://img.shields.io/badge/CORE-LUA%205.1%20ZERO--TAINT-18181b?style=for-the-badge&logo=lua&logoColor=e4e4e7&labelColor=050505)](https://github.com/Soodoqie?tab=repositories)
-[![Followers](https://img.shields.io/github/followers/Soodoqie?style=for-the-badge&logo=github&logoColor=e4e4e7&color=18181b&labelColor=050505&label=FOLLOWERS)](https://github.com/Soodoqie)
+<p>
+  <a href="https://github.com/Soodoqie/AttuneParser"><img src="assets/btn-attune.svg" height="42" alt="AttuneParser" /></a>
+  <a href="https://github.com/Soodoqie/TalorianTP"><img src="assets/btn-talorian.svg" height="42" alt="TalorianTP" /></a>
+  <a href="https://github.com/Soodoqie/ElvUI-16.04-335a"><img src="assets/btn-elvui.svg" height="42" alt="ElvUI 16.04" /></a>
+  <a href="https://github.com/Soodoqie/WIM-3.3.5a"><img src="assets/btn-wim.svg" height="42" alt="WIM 3.20.1" /></a>
+  <a href="https://t.me/sodooqie"><img src="assets/btn-tg.svg" height="42" alt="Telegram @sodooqie" /></a>
+</p>
 
-<br/>
+<img src="assets/terminal-live.svg" alt="./soodoesqai.sh live terminal telemetry" width="100%" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png" />
-  <img src="assets/divider-light.png" alt="" width="540" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-live-dark.svg" />
+  <img src="assets/divider-live-light.svg" alt="" width="540" />
 </picture>
 
-</div>
-
-```txt
-$ ./soodoesqai.sh --about
-> WoW 3.3.5a (WotLK / WoW Prime) addon engineering & modern backports
-> focus: zero combat taint · instant /reload · clean native UI · Lua 5.1 CI
-```
-
-Создаю и поддерживаю экосистему аддонов и современных бэкпортов для **World of Warcraft 3.3.5a / WoW Prime**.
-Во всех проектах действуют строгие инженерные правила: **быстрый `/reload` без шторма запросов к серверу**, **0 combat taint** (подтверждается байткод-проверкой `OP_SETGLOBAL` и 35+ CI-прогонами в Lupa), выверенный интерфейс и чистая `ruRU`-локализация.
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png" />
-  <img src="assets/divider-light.png" alt="" width="460" />
-</picture>
 </div>
 
 ### `// 01. PROJECTS & ADDONS`
@@ -95,30 +82,57 @@ $ ./soodoesqai.sh --about
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png" />
-  <img src="assets/divider-light.png" alt="" width="460" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-live-dark.svg" />
+  <img src="assets/divider-live-light.svg" alt="" width="460" />
 </picture>
 </div>
 
-### `// 02. LOADOUT & STACK`
+### `// 02. DOSSIER & ENGINEERING`
 
-| Слой | Стек и стандарты |
+<details>
+<summary><strong><code>›</code> cat /etc/soodoesqai/manifest.txt — принципы разработки</strong></summary>
+
+<br/>
+
+- **Zero Combat Taint:** строгий байткод-аудит Lua 5.1 (`OP_SETGLOBAL` whitelist), никаких записей в чужие глобалы и Blizzard-фреймы, чистые `SecureActionButtonTemplate` макросы.
+- **Zero-Storm `/reload`:** пассивная синхронизация с нативным FrameXML клиента, отсутствие лишних `CMSG_ITEM_QUERY_SINGLE` / `GetItemInfo` волн и компактная 1-строчная упаковка `SavedVariables`.
+- **Автоматический CI на каждый тег:** 35+ прогонов Lupa (integrated + standalone), статический аудит локалов (`< 195`) и кодировок, автоматическая сборка релизных `.zip` в GitHub Actions.
+
+</details>
+
+<details>
+<summary><strong><code>›</code> cat /etc/soodoesqai/loadout.conf — рекомендуемая сборка WoW Prime</strong></summary>
+
+<br/>
+
+| Порядок | Аддон | Роль в связке |
+| --- | --- | --- |
+| **`01`** | [**AttuneParser**](https://github.com/Soodoqie/AttuneParser/releases/latest) | Базовое ядро поглощения, ковки Вальдриса, вех `ATREW_1129`, калькулятора статов и аукциона |
+| **`02`** | [**TalorianTP**](https://github.com/Soodoqie/TalorianTP/releases/latest) | Телепорты в 128 локаций, автопризыв Талориана, сейф золота, Пепе и M+ поверх ядра `AttuneParser` |
+| **`03`** | [**ElvUI 16.04**](https://github.com/Soodoqie/ElvUI-16.04-335a/releases) | Современный модульный UI с `Compat335`, скинами WoW Prime и Черепом-стражем |
+| **`04`** | [**WIM 3.20.1**](https://github.com/Soodoqie/WIM-3.3.5a/releases/latest) | Окна шёпота с индикатором набора W2W и безопасным фокусом `Enter` |
+
+</details>
+
+<br/>
+
+| Слой | Стек |
 | --- | --- |
-| **`01` Связка WoW Prime** | [**AttuneParser**](https://github.com/Soodoqie/AttuneParser/releases/latest) (ядро) + [**TalorianTP**](https://github.com/Soodoqie/TalorianTP/releases/latest) (телепорты & спутники) + опционально [**ElvUI**](https://github.com/Soodoqie/ElvUI-16.04-335a/releases) & [**WIM**](https://github.com/Soodoqie/WIM-3.3.5a/releases/latest) |
-| **`02` Клиент и протокол** | `Lua 5.1` (`Interface 30300`), Blizzard FrameXML, WoW Prime `ASMSG_*` / `ACMSG_*`, пассивная гидратация |
-| **`03` Надёжность и CI** | `Python` + `Lupa` (35+ сьютов), статический аудит байткода (`OP_SETGLOBAL`, `< 195` локалов), парсеры `WDB`/`DBC`/`GXAR`, GitHub Actions |
+| **`01` Клиент** | `Lua 5.1` (`Interface 30300`), Blizzard FrameXML, WoW Prime `ASMSG_*` / `ACMSG_*` |
+| **`02` Инструменты** | `Python` + `Lupa` CI, парсеры `WDB` / `DBC` / `GXAR`, `GitHub Actions` |
+| **`03` Связь** | Telegram [**@sodooqie**](https://t.me/sodooqie) · [![Followers](https://img.shields.io/github/followers/Soodoqie?style=flat-square&color=27272a&labelColor=09090b&label=followers)](https://github.com/Soodoqie) |
 
 <div align="center">
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png" />
-  <img src="assets/divider-light.png" alt="" width="380" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-live-dark.svg" />
+  <img src="assets/divider-live-light.svg" alt="" width="380" />
 </picture>
 
 <br/>
 
-<sub>† bugs, feedback &amp; collabs → <a href="https://t.me/sodooqie"><strong>t.me/sodooqie</strong></a> · <code>./soodoesqai.sh</code> †</sub>
+<sub>† bugs, ideas &amp; collabs → <a href="https://t.me/sodooqie"><strong>t.me/sodooqie</strong></a> · <code>./soodoesqai.sh</code> †</sub>
 
 </div>
