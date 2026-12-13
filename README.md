@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="./soodoesqai.sh — WoW 3.3.5a &amp; WoW Prime Addon Suite" width="100%" />
+<img src="assets/banner-sh.svg" alt="./soodoesqai.sh — WoW 3.3.5a &amp; WoW Prime Addon Suite" width="100%" />
 
 <br/>
 
